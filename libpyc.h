@@ -11,6 +11,7 @@ void printInt(int promt);
 
 int parseInt(str chacacters);
 
+int len(str characters);
 
 #define print(x) _Generic((x), \
     str: printString,           \

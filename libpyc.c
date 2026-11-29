@@ -1,14 +1,30 @@
 #include <string.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <ctype.h>
 #include "libpyc.h"
+
+int len(str characters)
+{
+    return strlen(characters);
+}
 
 int parseInt(str characters)
 {
+    if (characters == NULL || *characters == '\0')
+    {
+        fprintf(stderr, "Runtime Error: Empty or NULL string provided.\n");
+        abort();
+    }
     int result = 0,i = 0;
     while(characters[i] != '\0')
     {
         char buffer = characters[i];
+        if (!isdigit(buffer))
+        {
+            fprintf(stderr, "Runtime Error: Non Integers are string provided.\n");
+            abort();
+        }
         result = result * 10 + (buffer - 48);
         i++;
     }
