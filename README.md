@@ -1,8 +1,8 @@
-# c-pythonic 🐍⚙️
+# libpyc 🐍⚙️
 
 A lightweight, growing C library designed to bring Python's clean syntax, dynamic data structures, and built-in conveniences into standard C11.
 
-Started as an experiment with the C preprocessor and dynamic memory allocation, this project aims to recreate familiar Python workflows—like dynamic string input, type-overloaded printing, and automatic memory management—under the hood in C.
+Started as an experiment with the C preprocessor and dynamic memory allocation, **`libpyc`** aims to recreate familiar Python workflows—like dynamic string input, type-overloaded printing, and automatic memory management—under the hood in C.
 
 ## ✨ Current Features
 * **`str` & Dynamic `input()`**: Reads arbitrary-length strings from `stdin` without fixed buffer limits using a dynamic linked-list buffer.
