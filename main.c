@@ -5,6 +5,6 @@ int main(void)
 {
     str name = input("Enter Your Name: ");
     int age = int(input("Enter Your Age: "));
-    print("Hello ",name);
-    print("Your age is",age);
+    print(name);
+    print(age);
 }
