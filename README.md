@@ -14,3 +14,8 @@ Started as an experiment with the C preprocessor and dynamic memory allocation, 
 - [ ] **Multi-argument `print()`**: Support comma-separated arguments and custom separators (`print("Age:", age)`).
 - [ ] **Dynamic `list` & `len()`**: Generic resizable arrays with `.append()`, `.pop()`, and `_Generic`-powered `len()`.
 - [ ] **Simplified File I/O**: Pythonic wrappers for reading and writing files.
+
+## 👨‍💻 Author
+**Tusyaa Bala Ganash K**
+* **LinkedIn:** [Connect with me on LinkedIn]([https://linkedin.com/in/tusyaa-bala-ganash-k])
+
