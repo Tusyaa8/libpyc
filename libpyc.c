@@ -4,10 +4,22 @@
 #include <ctype.h>
 #include "libpyc.h"
 
-int len(str characters)
+int lenString(str characters)
 {
     return strlen(characters);
 }
+
+int lenInt(int characters)
+{
+    int length = 0;
+    while (characters > 0)
+    {
+        length++;
+        characters /= 10;
+    }
+    return length;
+}
+
 
 int parseInt(str characters)
 {

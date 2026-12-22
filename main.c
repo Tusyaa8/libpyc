@@ -6,5 +6,6 @@ int main(void)
     int age = int(input("Enter Your Age: "));
     print(len(name));
     print(name);
+    print(len(age));
     print(age);
 }
